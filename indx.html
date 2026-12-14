@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Car Washing Centre | Doorstep & Premium Car Detailing Warora</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+          colors: {
+            brand: {
+              cyan: '#00d2ff',
+              blue: '#0066ff',
+              dark: '#080c14',
+              card: '#111827',
+              border: '#1f293d',
+              accent: '#25d366'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { background-color: #060911; color: #f3f4f6; }
+    .glow-cyan { box-shadow: 0 0 25px rgba(0, 210, 255, 0.25); }
+    .glow-green { box-shadow: 0 0 25px rgba(37, 211, 102, 0.3); }
+    .glass-card { background: rgba(17, 24, 39, 0.85); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.08); }
+    .badge-blur { background: rgba(6, 9, 17, 0.75); backdrop-filter: blur(8px); border: 1px solid rgba(0, 210, 255, 0.3); }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #060911; }
+    ::-webkit-scrollbar-thumb { background: #1f293d; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #00d2ff; }
+    .inp { width: 100%; padding: 0.7rem 0.9rem; background: rgba(8,12,20,0.9); border: 1px solid #1f293d; border-radius: 0.75rem; color: #fff; font-size: 0.875rem; outline: none; }
+    .inp:focus { border-color: #00d2ff; box-shadow: 0 0 0 1px #00d2ff; }
+    .btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.5rem 0.8rem; border-radius: 0.6rem; font-size: 0.75rem; font-weight: 700; transition: 0.2s; cursor: pointer; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-cyan selection:text-black pb-24">
+
+  <!-- ================= PUBLIC SITE ================= -->
+  <div id="siteView">
+
+    <header class="sticky top-0 z-50 glass-card border-b border-brand-border">
+      <div class="max-w-xl mx-auto px-4 py-3.5 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="relative group">
+            <div class="absolute -inset-0.5 bg-gradient-to-r from-brand-cyan to-brand-blue rounded-xl blur opacity-75"></div>
+            <svg class="relative w-11 h-11 rounded-xl bg-brand-dark p-2" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="64" height="64" rx="14" fill="#080C14"/>
+              <path d="M8 38C16 38 20 44 28 44C36 44 40 38 48 38C56 38 60 42 60 42" stroke="#00D2FF" stroke-width="3" stroke-linecap="round"/>
+              <path d="M14 36L21 22C22.5 19 25 18 29 18H37C41 18 43.5 19 45 22L52 36C54 36 56 38 56 40V43C56 44.1 55.1 45 54 45H52C50.9 45 50 44.1 50 43V41H16V43C16 44.1 15.1 45 14 45H12C10.9 45 10 44.1 10 43V40C10 38 12 36 14 36Z" fill="url(#carGradient)"/>
+              <circle cx="18" cy="35" r="2.5" fill="#00D2FF"/>
+              <circle cx="48" cy="35" r="2.5" fill="#00D2FF"/>
+              <path d="M32 8C32 8 36 13 36 16C36 18.2 34.2 20 32 20C29.8 20 28 18.2 28 16C28 13 32 8 32 8Z" fill="#00D2FF"/>
+              <defs>
+                <linearGradient id="carGradient" x1="10" y1="18" x2="56" y2="45" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFFFFF"/>
+                  <stop offset="1" stop-color="#94A3B8"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <h1 class="text-base font-extrabold tracking-tight text-white uppercase leading-none">
+                SHREE <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan to-brand-blue">CAR WASH</span>
+              </h1>
+              <span class="inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-semibold bg-brand-cyan/10 text-brand-cyan border border-brand-cyan/20">PRO</span>
+            </div>
+            <p class="text-[11px] font-medium text-gray-400 tracking-wider uppercase mt-0.5">
+              <i class="fa-solid fa-location-dot text-brand-cyan text-[10px] mr-1"></i>WARORA CENTRE
+            </p>
+          </div>
+        </div>
+
+        <a href="tel:+918698601101" class="flex items-center gap-2 text-xs font-semibold px-3 py-2 rounded-lg bg-brand-border text-gray-200 hover:text-white border border-transparent hover:border-brand-cyan/50 transition">
+          <i class="fa-solid fa-phone text-brand-cyan"></i>
+          <span class="hidden sm:inline">Call Us</span>
+        </a>
+      </div>
+    </header>
+
+    <section class="max-w-xl mx-auto px-4 pt-6 pb-2 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-cyan/10 border border-brand-cyan/20 text-brand-cyan text-xs font-medium mb-3">
+        <span class="w-2 h-2 rounded-full bg-brand-cyan animate-pulse"></span>
+        Doorstep & On-Site Express Car Care
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight leading-tight">
+        Give Your Car The <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-cyan via-blue-400 to-brand-blue">Shine It Deserves</span>
+      </h2>
+      <p class="text-xs sm:text-sm text-gray-400 mt-2 max-w-md mx-auto">
+        High-pressure snow foam wash, interior deep steam cleaning, and detail wheel shining at your location in Warora.
+      </p>
+    </section>
+
+    <section class="max-w-xl mx-auto px-4 py-4 space-y-3">
+      <div class="flex items-center justify-between px-1">
+        <h3 class="text-xs font-bold uppercase tracking-wider text-gray-400">Our Premium Services</h3>
+        <span class="text-[11px] text-brand-cyan font-semibold">Tap photo to select</span>
+      </div>
+
+      <div class="group relative rounded-2xl overflow-hidden border border-brand-border shadow-xl cursor-pointer transition hover:border-brand-cyan/50" onclick="selectServiceFromCard('Full Body Wash & Foam Clean')">
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent z-10 opacity-90"></div>
+        <img src="https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1000&q=80" alt="Foam Wash" class="w-full h-52 object-cover object-center group-hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/800x400/111827/00d2ff?text=High+Pressure+Foam+Wash'">
+        <div class="absolute top-3 left-3 z-20">
+          <span class="badge-blur text-brand-cyan text-[11px] font-bold px-3 py-1 rounded-full uppercase tracking-wider flex items-center gap-1.5 shadow-lg"><i class="fa-solid fa-spray-can-sparkles"></i> FOAM WASH</span>
+        </div>
+        <div class="absolute bottom-3 left-3 right-3 z-20 flex justify-between items-end">
+          <div>
+            <h4 class="text-lg font-extrabold text-white group-hover:text-brand-cyan transition">High-Pressure Snow Foam</h4>
+            <p class="text-xs text-gray-300">Scratch-free dirt removal & deep paint conditioning</p>
+          </div>
+          <span class="text-xs font-bold bg-brand-cyan text-black px-2.5 py-1 rounded-lg">Book</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3">
+        <div class="group relative rounded-2xl overflow-hidden border border-brand-border shadow-lg cursor-pointer transition hover:border-brand-cyan/50" onclick="selectServiceFromCard('Wheel & Rim Deep Cleaning')">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent z-10 opacity-80"></div>
+          <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?auto=format&fit=crop&w=600&q=80" alt="Wheel Cleaning" class="w-full h-40 object-cover group-hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/400x300/111827/00d2ff?text=Wheel+Cleaning'">
+          <div class="absolute top-2.5 left-2.5 z-20">
+            <span class="badge-blur text-xs font-bold text-gray-200 px-2.5 py-0.5 rounded-full text-[10px]">WHEEL CARE</span>
+          </div>
+          <div class="absolute bottom-2.5 left-2.5 right-2.5 z-20">
+            <h4 class="text-xs font-bold text-white group-hover:text-brand-cyan transition">Deep Rim & Tire Polish</h4>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden border border-brand-border shadow-lg cursor-pointer transition hover:border-brand-cyan/50" onclick="selectServiceFromCard('Interior Deep Vacuum & Steam')">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent z-10 opacity-80"></div>
+          <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?auto=format&fit=crop&w=600&q=80" alt="Interior Cleaning" class="w-full h-40 object-cover group-hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/400x300/111827/00d2ff?text=Interior+Cleaning'">
+          <div class="absolute top-2.5 left-2.5 z-20">
+            <span class="badge-blur text-xs font-bold text-gray-200 px-2.5 py-0.5 rounded-full text-[10px]">INTERIOR</span>
+          </div>
+          <div class="absolute bottom-2.5 left-2.5 right-2.5 z-20">
+            <h4 class="text-xs font-bold text-white group-hover:text-brand-cyan transition">Vacuum & Steam Clean</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="group relative rounded-2xl overflow-hidden border border-brand-border shadow-lg cursor-pointer transition hover:border-brand-cyan/50" onclick="selectServiceFromCard('Complete Car Detailing & Polish')">
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/70 to-transparent z-10"></div>
+        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1000&q=80" alt="Full Polish" class="w-full h-28 object-cover group-hover:scale-105 transition duration-500" onerror="this.src='https://placehold.co/800x200/111827/00d2ff?text=Full+Body+Detailing'">
+        <div class="absolute inset-y-0 left-4 z-20 flex flex-col justify-center">
+          <span class="text-[10px] font-bold text-brand-cyan tracking-widest uppercase">FRESH & GLOSSY</span>
+          <h4 class="text-sm font-extrabold text-white">Complete Premium Detailing</h4>
+          <p class="text-[11px] text-gray-300">Full Exterior + Interior Wash Combo</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section class="max-w-xl mx-auto px-4 pt-4">
+      <div class="glass-card rounded-3xl p-5 sm:p-6 shadow-2xl border border-brand-border relative overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-3/4 h-1 bg-gradient-to-r from-transparent via-brand-cyan to-transparent"></div>
+
+        <div class="mb-5">
+          <h3 class="text-lg font-extrabold text-white flex items-center gap-2">
+            <i class="fa-solid fa-calendar-check text-brand-cyan"></i> Book Your Appointment
+          </h3>
+          <p class="text-xs text-gray-400 mt-1">Fill in the details. Your booking is saved and sent to us on WhatsApp.</p>
+        </div>
+
+        <form id="carWashForm" class="space-y-4">
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="fullName">Full Name <span class="text-brand-cyan">*</span></label>
+            <input type="text" id="fullName" class="inp" placeholder="e.g. Rahul Sharma" required>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="phone">Phone Number <span class="text-brand-cyan">*</span></label>
+            <input type="tel" id="phone" class="inp" placeholder="e.g. 9876543210" pattern="[0-9+ ]{10,15}" required>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="carModel">Car Model & Number <span class="text-brand-cyan">*</span></label>
+            <input type="text" id="carModel" class="inp" placeholder="e.g. Maruti Swift / MH 34 AB 1234" required>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="serviceNeeded">Select Requirement <span class="text-brand-cyan">*</span></label>
+            <select id="serviceNeeded" class="inp" required>
+              <option value="" disabled selected>Choose a service package</option>
+              <option value="Full Body Wash & Foam Clean">Full Body Wash & Foam Clean</option>
+              <option value="Interior Deep Vacuum & Steam">Interior Deep Vacuum & Steam Clean</option>
+              <option value="Wheel & Rim Deep Cleaning">Wheel & Rim Deep Cleaning</option>
+              <option value="Complete Car Detailing & Polish">Complete Car Detailing & Polish (Combo)</option>
+              <option value="Basic Exterior Pressure Wash">Basic Exterior Pressure Wash</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="location">Customer Location / Address <span class="text-brand-cyan">*</span></label>
+            <textarea id="location" rows="2" class="inp resize-none" placeholder="Doorstep washing address or landmark in Warora" required></textarea>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="washDate">Preferred Date <span class="text-brand-cyan">*</span></label>
+              <input type="date" id="washDate" class="inp text-xs" required>
+            </div>
+            <div>
+              <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="washTime">Time Slot <span class="text-brand-cyan">*</span></label>
+              <input type="time" id="washTime" class="inp text-xs" required>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-1.5" for="userNotes">Special Requirements / Notes (Optional)</label>
+            <textarea id="userNotes" rows="2" class="inp resize-none" placeholder="e.g. Extra stain removal needed, preferred morning slot"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl bg-brand-accent hover:bg-emerald-500 text-black font-extrabold text-base tracking-wide flex items-center justify-center gap-2.5 shadow-lg glow-green transition active:scale-[0.98]">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span>SEND BOOKING ON WHATSAPP</span>
+          </button>
+
+          <p class="text-[11px] text-center text-gray-400">
+            <i class="fa-solid fa-shield-halved text-brand-cyan mr-1"></i> Confirmation on: <b>+91 8698601101</b>
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="max-w-xl mx-auto px-4 mt-8 text-center text-xs text-gray-500">
+      <p>© Shree Car Washing Centre • Warora. Premium Car Wash Experience.</p>
+      <p class="mt-2"><a href="#admin" class="hover:text-brand-cyan underline underline-offset-2">Admin Login</a></p>
+    </footer>
+  </div>
+
+  <!-- Floating WhatsApp button -->
+  <a id="floatWa" href="https://wa.me/918698601101?text=Hello%20Shree%20Car%20Wash%2C%20I%20want%20to%20book%20a%20service." target="_blank" rel="noopener"
+     class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-brand-accent text-white flex items-center justify-center shadow-2xl glow-green hover:scale-110 transition"
+     aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+  </a>
+
+  <!-- ================= ADMIN PANEL ================= -->
+  <div id="adminView" class="hidden">
+
+    <!-- Login -->
+    <section id="loginBox" class="max-w-sm mx-auto px-4 pt-16">
+      <div class="glass-card rounded-3xl p-6 border border-brand-border shadow-2xl">
+        <div class="text-center mb-5">
+          <div class="w-14 h-14 mx-auto rounded-2xl bg-brand-cyan/10 border border-brand-cyan/30 flex items-center justify-center text-brand-cyan text-2xl mb-3">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <h3 class="text-lg font-extrabold text-white">Admin Login</h3>
+          <p class="text-xs text-gray-400">Shree Car Wash Dashboard</p>
+        </div>
+        <form id="loginForm" class="space-y-3">
+          <input type="text" id="adminUser" class="inp" placeholder="Username" autocomplete="username" required>
+          <input type="password" id="adminPass" class="inp" placeholder="Password" autocomplete="current-password" required>
+          <p id="loginError" class="text-xs text-red-400 hidden">Wrong username or password.</p>
+          <button type="submit" class="w-full py-3 rounded-xl bg-brand-cyan text-black font-extrabold text-sm hover:opacity-90">LOGIN</button>
+          <a href="#" class="block text-center text-xs text-gray-500 hover:text-gray-300 pt-2">← Back to website</a>
+        </form>
+      </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="hidden max-w-3xl mx-auto px-4 py-6 space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-extrabold text-white">Bookings Dashboard</h2>
+          <p class="text-xs text-gray-400">Saved on this browser</p>
+        </div>
+        <div class="flex gap-2">
+          <button id="exportBtn" class="btn bg-brand-border text-gray-200 hover:text-white"><i class="fa-solid fa-file-csv"></i> Export CSV</button>
+          <button id="logoutBtn" class="btn bg-red-500/15 text-red-400 border border-red-500/30 hover:bg-red-500/25"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="stats"></div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <input type="text" id="searchBox" class="inp" placeholder="Search name, phone, car...">
+        <select id="statusFilter" class="inp sm:w-48">
+          <option value="All">All status</option>
+          <option value="Pending">Pending</option>
+          <option value="Confirmed">Confirmed</option>
+          <option value="Completed">Completed</option>
+          <option value="Cancelled">Cancelled</option>
+        </select>
+      </div>
+
+      <div id="bookingList" class="space-y-3"></div>
+    </section>
+  </div>
+
+  <div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 bg-brand-card border border-brand-cyan/50 text-white px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-xs hidden z-[60]">
+    <i class="fa-solid fa-circle-check text-brand-cyan text-base"></i>
+    <span id="toastMsg"></span>
+  </div>
+
+<script>
+  // ============ CONFIG (change these) ============
+  const CONFIG = {
+    whatsapp: "918698601101",          // country code + number, no +
+    displayPhone: "+91 8698601101",
+    adminUser: "admin",
+    adminPass: "Shree@123"             // CHANGE THIS
+  };
+
+  const DB_KEY = "scw_bookings";
+  const SESSION_KEY = "scw_admin_session";
+  const STATUSES = ["Pending", "Confirmed", "Completed", "Cancelled"];
+
+  // ============ HELPERS ============
+  const $ = id => document.getElementById(id);
+
+  function esc(str) {
+    return String(str ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function showToast(msg) {
+    $("toastMsg").textContent = msg;
+    $("toast").classList.remove("hidden");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(() => $("toast").classList.add("hidden"), 3000);
+  }
+
+  // Local date (not UTC), so IST users don't get yesterday's date
+  function todayLocal() {
+    const d = new Date();
+    d.setMinutes(d.getMinutes() - d.getTimezoneOffset());
+    return d.toISOString().split("T")[0];
+  }
+
+  function openWhatsApp(url) {
+    const w = window.open(url, "_blank", "noopener");
+    if (!w) window.location.href = url; // fallback if popup blocked
+  }
+
+  // ============ STORAGE ============
+  function getBookings() {
+    try { return JSON.parse(localStorage.getItem(DB_KEY)) || []; } catch (e) { return []; }
+  }
+  function setBookings(list) {
+    localStorage.setItem(DB_KEY, JSON.stringify(list));
+  }
+
+  // ============ PUBLIC: BOOKING FORM ============
+  function selectServiceFromCard(serviceName) {
+    const sel = $("serviceNeeded");
+    sel.value = serviceName;
+    $("carWashForm").scrollIntoView({ behavior: "smooth", block: "center" });
+    sel.classList.add("border-brand-cyan", "ring-2", "ring-brand-cyan");
+    setTimeout(() => sel.classList.remove("ring-2", "ring-brand-cyan"), 1500);
+    showToast(`Selected: ${serviceName}`);
+  }
+
+  $("washDate").value = todayLocal();
+
+  $("carWashForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const booking = {
+      id: "B" + Date.now().toString(36).toUpperCase(),
+      createdAt: new Date().toISOString(),
+      name: $("fullName").value.trim(),
+      phone: $("phone").value.trim(),
+      carModel: $("carModel").value.trim(),
+      service: $("serviceNeeded").value,
+      location: $("location").value.trim(),
+      date: $("washDate").value,
+      time: $("washTime").value,
+      notes: $("userNotes").value.trim(),
+      status: "Pending"
+    };
+
+    if (!booking.name || !booking.phone || !booking.carModel || !booking.service || !booking.location || !booking.date || !booking.time) {
+      showToast("Please fill all required fields!");
+      return;
+    }
+
+    // Save booking locally
+    const list = getBookings();
+    list.unshift(booking);
+    setBookings(list);
+
+    // Build WhatsApp message
+    let msg = `*NEW BOOKING - SHREE CAR WASH WARORA* 🚗✨\n`;
+    msg += `Booking ID: ${booking.id}\n`;
+    msg += `------------------------------------\n`;
+    msg += `👤 *Customer Name:* ${booking.name}\n`;
+    msg += `📞 *Phone Number:* ${booking.phone}\n`;
+    msg += `🚘 *Car Model/No:* ${booking.carModel}\n`;
+    msg += `🛠️ *Service Required:* ${booking.service}\n`;
+    msg += `📍 *Service Location:* ${booking.location}\n`;
+    msg += `📅 *Preferred Date:* ${booking.date}\n`;
+    msg += `⏰ *Preferred Time:* ${booking.time}\n`;
+    if (booking.notes) msg += `📝 *Notes:* ${booking.notes}\n`;
+    msg += `------------------------------------\n`;
+    msg += `Please confirm my slot for this wash!`;
+
+    openWhatsApp(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`);
+
+    showToast("Booking saved & sent on WhatsApp!");
+    this.reset();
+    $("washDate").value = todayLocal();
+  });
+
+  // ============ ROUTING (#admin) ============
+  function route() {
+    const isAdmin = window.location.hash === "#admin";
+    $("siteView").classList.toggle("hidden", isAdmin);
+    $("adminView").classList.toggle("hidden", !isAdmin);
+    $("floatWa").classList.toggle("hidden", isAdmin);
+    if (isAdmin) renderAdmin();
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", route);
+
+  // ============ ADMIN: LOGIN / LOGOUT ============
+  function isLoggedIn() {
+    return sessionStorage.getItem(SESSION_KEY) === "yes";
+  }
+
+  $("loginForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const u = $("adminUser").value.trim();
+    const p = $("adminPass").value;
+    if (u === CONFIG.adminUser && p === CONFIG.adminPass) {
+      sessionStorage.setItem(SESSION_KEY, "yes");
+      $("loginError").classList.add("hidden");
+      this.reset();
+      renderAdmin();
+      showToast("Logged in successfully");
+    } else {
+      $("loginError").classList.remove("hidden");
+    }
+  });
+
+  $("logoutBtn").addEventListener("click", function () {
+    sessionStorage.removeItem(SESSION_KEY);
+    window.location.hash = "";
+    showToast("Logged out");
+  });
+
+  // ============ ADMIN: DASHBOARD ============
+  function renderAdmin() {
+    if (!isLoggedIn()) {
+      $("loginBox").classList.remove("hidden");
+      $("dashboard").classList.add("hidden");
+      return;
+    }
+    $("loginBox").classList.add("hidden");
+    $("dashboard").classList.remove("hidden");
+    renderStats();
+    renderList();
+  }
+
+  function renderStats() {
+    const list = getBookings();
+    const count = s => list.filter(b => b.status === s).length;
+    const cards = [
+      ["Total", list.length, "text-white"],
+      ["Pending", count("Pending"), "text-yellow-400"],
+      ["Confirmed", count("Confirmed"), "text-brand-cyan"],
+      ["Completed", count("Completed"), "text-brand-accent"]
+    ];
+    $("stats").innerHTML = cards.map(([label, val, color]) => `
+      <div class="glass-card rounded-2xl p-4 border border-brand-border">
+        <p class="text-[11px] uppercase tracking-wider text-gray-400 font-bold">${label}</p>
+        <p class="text-2xl font-extrabold ${color}">${val}</p>
+      </div>`).join("");
+  }
+
+  function renderList() {
+    const q = $("searchBox").value.trim().toLowerCase();
+    const st = $("statusFilter").value;
+    const items = getBookings().filter(b => {
+      const matchStatus = st === "All" || b.status === st;
+      const hay = `${b.name} ${b.phone} ${b.carModel} ${b.id}`.toLowerCase();
+      return matchStatus && (!q || hay.includes(q));
+    });
+
+    if (!items.length) {
+      $("bookingList").innerHTML = `<div class="text-center text-gray-500 text-sm py-10 glass-card rounded-2xl border border-brand-border">No bookings found.</div>`;
+      return;
+    }
+
+    const badge = {
+      Pending: "bg-yellow-500/15 text-yellow-400 border-yellow-500/30",
+      Confirmed: "bg-brand-cyan/15 text-brand-cyan border-brand-cyan/30",
+      Completed: "bg-brand-accent/15 text-brand-accent border-brand-accent/30",
+      Cancelled: "bg-red-500/15 text-red-400 border-red-500/30"
+    };
+
+    $("bookingList").innerHTML = items.map(b => {
+      const phoneDigits = b.phone.replace(/\D/g, "");
+      const waNum = phoneDigits.length === 10 ? "91" + phoneDigits : phoneDigits;
+      const custMsg = encodeURIComponent(
+        `Hello ${b.name}, this is Shree Car Wash Warora. Your booking (${b.id}) for "${b.service}" on ${b.date} at ${b.time} is ${b.status.toLowerCase()}. Thank you!`
+      );
+      return `
+      <div class="glass-card rounded-2xl p-4 border border-brand-border">
+        <div class="flex flex-wrap justify-between gap-2 mb-2">
+          <div>
+            <p class="font-extrabold text-white">${esc(b.name)} <span class="text-[11px] text-gray-500 font-normal">#${esc(b.id)}</span></p>
+            <p class="text-xs text-gray-400">${esc(b.date)} • ${esc(b.time)}</p>
+          </div>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border h-fit ${badge[b.status]}">${b.status}</span>
+        </div>
+        <div class="text-xs text-gray-300 space-y-1 mb-3">
+          <p><i class="fa-solid fa-phone text-brand-cyan w-4"></i> ${esc(b.phone)}</p>
+          <p><i class="fa-solid fa-car text-brand-cyan w-4"></i> ${esc(b.carModel)}</p>
+          <p><i class="fa-solid fa-spray-can-sparkles text-brand-cyan w-4"></i> ${esc(b.service)}</p>
+          <p><i class="fa-solid fa-location-dot text-brand-cyan w-4"></i> ${esc(b.location)}</p>
+          ${b.notes ? `<p><i class="fa-solid fa-note-sticky text-brand-cyan w-4"></i> ${esc(b.notes)}</p>` : ""}
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <select onchange="updateStatus('${b.id}', this.value)" class="inp !w-auto !py-1.5 !text-xs">
+            ${STATUSES.map(s => `<option ${s === b.status ? "selected" : ""}>${s}</option>`).join("")}
+          </select>
+          <a href="https://wa.me/${waNum}?text=${custMsg}" target="_blank" rel="noopener" class="btn bg-brand-accent text-black"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+          <a href="tel:+${waNum}" class="btn bg-brand-border text-gray-200"><i class="fa-solid fa-phone"></i> Call</a>
+          <button onclick="deleteBooking('${b.id}')" class="btn bg-red-500/15 text-red-400 border border-red-500/30 ml-auto"><i class="fa-solid fa-trash"></i> Delete</button>
+        </div>
+      </div>`;
+    }).join("");
+  }
+
+  function updateStatus(id, status) {
+    const list = getBookings().map(b => b.id === id ? { ...b, status } : b);
+    setBookings(list);
+    renderStats();
+    renderList();
+    showToast(`Status set to ${status}`);
+  }
+
+  function deleteBooking(id) {
+    if (!confirm("Delete this booking permanently?")) return;
+    setBookings(getBookings().filter(b => b.id !== id));
+    renderStats();
+    renderList();
+    showToast("Booking deleted");
+  }
+
+  $("searchBox").addEventListener("input", renderList);
+  $("statusFilter").addEventListener("change", renderList);
+
+  // ============ ADMIN: CSV EXPORT ============
+  $("exportBtn").addEventListener("click", function () {
+    const list = getBookings();
+    if (!list.length) return showToast("No bookings to export");
+    const headers = ["ID", "Created", "Name", "Phone", "Car", "Service", "Location", "Date", "Time", "Notes", "Status"];
+    const rows = list.map(b => [b.id, b.createdAt, b.name, b.phone, b.carModel, b.service, b.location, b.date, b.time, b.notes, b.status]);
+    const csv = [headers, ...rows]
+      .map(r => r.map(v => `"${String(v ?? "").replace(/"/g, '""')}"`).join(","))
+      .join("\n");
+    const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `bookings_${todayLocal()}.csv`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+
+  // ============ INIT ============
+  route();
+</script>
+</body>
+</html>
